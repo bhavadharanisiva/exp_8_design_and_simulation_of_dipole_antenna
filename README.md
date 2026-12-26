@@ -90,21 +90,30 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 ---
 
 ## Observations
+<img width="1622" height="872" alt="image" src="https://github.com/user-attachments/assets/ab55f348-db5a-4398-878e-fc5294e5e6ad" />
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="410" height="231" alt="image" src="https://github.com/user-attachments/assets/a9f3e848-11fa-4303-a04f-abfca03c3183" />
+
 
 
 ### Graphs
 
 * S11 vs frequency
-*(Include your own graph)*
+<img width="1121" height="632" alt="image" src="https://github.com/user-attachments/assets/cf46a6fd-8d70-480e-bdd7-902853127a7a" />
+<img width="412" height="248" alt="image" src="https://github.com/user-attachments/assets/ae1ea544-34db-45ca-ad15-091e26abdd79" />
+
 
 * VSWR vs frequency
-*(Include your own graph)*
+<img width="870" height="507" alt="image" src="https://github.com/user-attachments/assets/80c0d299-94c3-4b54-b0bd-5b0c3e10e172" />
+<img width="393" height="262" alt="image" src="https://github.com/user-attachments/assets/ce3d3de8-e6a7-4026-bc98-14e00cf64077" />
+<img width="857" height="507" alt="image" src="https://github.com/user-attachments/assets/dfc5bdd9-4978-45cd-a724-34db7f14aafc" />
+<img width="405" height="213" alt="image" src="https://github.com/user-attachments/assets/fc7da970-7cc7-44a8-8a39-022b4fe7ab06" />
+
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
----
+<img width="997" height="568" alt="image" src="https://github.com/user-attachments/assets/fc339744-45b3-4770-b4cd-f7bbd32368ad" />
+
+<img width="403" height="246" alt="image" src="https://github.com/user-attachments/assets/c35f8147-8d1d-48dd-9c7d-b081881456ab" />
 
 ## Precautions
 
@@ -115,14 +124,14 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ## Result
  
-Resonant Frequency = GHz  
+Resonant Frequency = 2.4GHz  
 
-Return loss = dB
+Return loss = 20dB
 
-VSWR = 
+VSWR = 1.22
 
-Gain = 
+Gain = 2.15DBI
 
 ## Conclusion
 
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
